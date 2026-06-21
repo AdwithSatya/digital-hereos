@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+*.db
+*.sqlite3
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+dist/
+.cache/
+*.local
+
+# Vite
+bill-splitter/dist/
+bill-splitter/.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+bill-splitter/README.md
+
